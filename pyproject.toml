@@ -1,0 +1,8 @@
+[project]
+name="excel-exporter"
+version="0.1.0"
+description = "A sample excel exporter"
+requires-python = ">=3.13"
+dependencies = [
+    "openpyxl>=3.1.5",
+]
